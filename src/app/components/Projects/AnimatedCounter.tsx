@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import styles from './animatedCounter.module.scss';
+import styles from './AnimatedCounter.module.scss';
 
 
 
